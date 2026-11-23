@@ -159,3 +159,9 @@ ffmpeg -i input.mp4 -vf scale=-2:540 -crf 30 -c:a copy output.mp4
 - [ ] Google Analyticsの導入
 - [ ] ファビコンの設定
 - [ ] 画像最適化（WebP対応）
+
+## CI（最低限）
+CI に置くのは「壊れたまま本番に出ると困るもの」（型・テスト・build など）だけ。行数・色・CSS・導線・
+スクショ目視は CI に足さず、実装の最後に手元で回す。**CI が緑でも「できた」と言わない。**
+新しいチェックは、まずこの md に書く。詳細は `~/.dotfiles/knowledge/AGENTS.md`。
+
